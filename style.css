@@ -1,0 +1,106 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: linear-gradient(135deg, #4facfe, #9aebef);
+    color: #ffffff;
+    text-align: center;
+}
+
+
+h1 {
+    padding: 25px;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin: 20px;
+    flex-wrap: wrap;
+}
+
+
+.card {
+    background: rgba(255, 255, 255, 0.9);
+    color: #333;
+    padding: 25px;
+    border-radius: 15px;
+    width: 320px;
+    text-align: left;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    backdrop-filter: blur(10px);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.25);
+}
+
+
+input {
+    padding: 10px;
+    width: 65%;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    outline: none;
+    transition: 0.3s;
+}
+
+input:focus {
+    border-color: #4facfe;
+    box-shadow: 0 0 5px rgba(79,172,254,0.5);
+}
+
+
+button {
+    padding: 10px 14px;
+    background: linear-gradient(135deg, #ff9a44, #fc6076);
+    border: none;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    transform: scale(1.05);
+    background: linear-gradient(135deg, #fc6076, #ff9a44);
+}
+
+
+#history button {
+    margin: 5px 5px 0 0;
+    padding: 6px 10px;
+    background: #4facfe;
+    border-radius: 20px;
+    font-size: 12px;
+}
+
+#history button:hover {
+    background: #00c6ff;
+}
+
+.console {
+    width: 75%;
+    margin: 30px auto;
+    background: rgba(255,255,255,0.95);
+    color: #333;
+    border-radius: 15px;
+    padding: 15px;
+    text-align: left;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+}
+
+
+.event {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color: #fff;
+    padding: 12px;
+    border-radius: 8px;
+    min-height: 100px;
+    font-family: monospace;
+    box-shadow: inset 0 0 8px rgba(0,0,0,0.2);
+}
